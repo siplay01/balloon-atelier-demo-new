@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Balloon Atelier, personalized balloons in Studio City, Los Angeles</title>
+<meta name="description" content="Personalized balloon sets for birthdays, gender reveals and showers. Made by hand in Studio City. Choose a set and order by Instagram DM.">
+<meta property="og:title" content="Balloon Atelier, personalized balloons in Studio City, Los Angeles">
+<meta property="og:description" content="Personalized balloon sets for birthdays, gender reveals and showers. Made by hand in Studio City. Choose a set and order by Instagram DM.">
+<meta name="theme-color" content="#3a131a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%233a131a'/%3E%3Cellipse cx='16' cy='13' rx='8' ry='9' fill='%23f0dcd3'/%3E%3Cpath d='M16 22v8' stroke='%23cfa860' stroke-width='1.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Pinyon+Script&family=Ysabeau+Office:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#name" data-start>Skip to the order</a>
+<header class="card" id="top">
+  <a class="logo" href="#top" aria-label="Balloon Atelier, back to top"><span>BALLOON</span><i>Atelier</i></a>
+  <div class="art" id="hero"></div>
+  <p class="now"><span data-name></span><b data-price></b></p>
+  <div class="who">
+    <h1>Personalized balloons, made by hand in Studio City</h1>
+    <p>Birthdays, gender reveals, baby and bridal showers across Los Angeles.</p>
+    <div class="acts"><a class="cta light" href="#name" data-start>Start your order</a><a class="cta ghost" href="https://ig.me/m/balloonatelier.la" target="_blank" rel="noopener">Order by DM</a></div>
+  </div>
+</header>
+
+<div class="page">
+<nav aria-label="Main"><a href="#name" data-start>Order</a><a href="#work">Work</a><a href="#know">Questions</a><a href="https://www.instagram.com/balloonatelier.la/" target="_blank" rel="noopener">Instagram</a></nav>
+<main>
+<form id="build" novalidate>
+  <div class="design">
+    <div class="stage"><div class="art" id="art"></div><p class="cap"><span data-name></span><b data-price></b></p></div>
+
+    <div class="words">
+      <label class="ask" for="name"><span class="n">1</span>Name or message</label>
+      <input id="name" class="big" maxlength="28" autocomplete="off" placeholder="Sofia" aria-describedby="nameE">
+      <p class="err" id="nameE"></p>
+      <label class="small" for="line2">Second line, optional</label>
+      <input id="line2" maxlength="28" autocomplete="off" placeholder="sweet sixteen">
+    </div>
+
+    <fieldset class="line"><legend class="ask"><span class="n">2</span>Choose a set</legend><div class="row" id="sets"></div>
+      <div class="about"><h3 data-name></h3><p id="aboutText"></p><p data-note></p></div></fieldset>
+
+    <section class="step" aria-labelledby="s3">
+      <h2 class="ask" id="s3"><span class="n">3</span><span id="s3t"></span></h2>
+
+      <div id="own" hidden>
+        <dl class="meter"><div><dt>Balloons</dt><dd id="mCount"></dd></div><div><dt>Height, estimate</dt><dd id="mTall"></dd></div><div><dt>Fits in, estimate</dt><dd id="mCar"></dd></div><div><dt>Price</dt><dd>By message</dd></div></dl>
+        <fieldset><legend>Color for the next balloon: <span id="curName"></span></legend><div class="swatches" id="cur"></div></fieldset>
+        <fieldset><legend>Add a balloon</legend><div class="adds" id="adds"></div><p class="hint" id="addNote" role="status"></p></fieldset>
+        <div class="field"><h3 id="inSet">In your set</h3><ul class="lines" id="lines" aria-labelledby="inSet"></ul><p class="hint" id="empty">Nothing yet. Add a balloon above.</p><p class="err" id="ownE"></p></div>
+      </div>
+
+      <div class="opts">
+        <div>
+          <fieldset data-for="bouquet"><legend>How many balloons</legend><div class="chips" id="size"></div></fieldset>
+          <fieldset data-for="bouquet"><legend>Add a balloon with the name</legend><div class="chips" id="named"></div></fieldset>
+          <fieldset data-for="themed"><legend>What do they love?</legend><div class="chips" id="theme"></div><p class="hint" data-note aria-live="polite"></p></fieldset>
+          <div class="field" id="otherRow"><label for="other">Which theme?</label><input id="other" maxlength="60" autocomplete="off" aria-describedby="otherE"><p class="err" id="otherE"></p></div>
+          <fieldset data-for="reveal"><legend>Color inside the box</legend><div class="chips" id="inside"></div></fieldset>
+          <fieldset id="palRow"><legend>Colors</legend><div class="pals" id="pal"></div><p class="hint">Or tap a balloon in the drawing to change its color.</p></fieldset>
+          <p class="hint" id="nameNote" role="status"></p>
+        </div>
+        <div>
+          <fieldset id="kindRow"><legend>The balloon with the name</legend><div class="chips" id="kind"></div><p class="hint" id="kindNote" data-note aria-live="polite"></p></fieldset>
+          <fieldset id="inkRow"><legend>Lettering color</legend><div class="chips" id="ink"></div><p class="hint" id="inkNote" aria-live="polite"></p></fieldset>
+          <fieldset id="tailsRow"><legend>Tails</legend><div class="chips" id="tails"></div></fieldset>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section class="step when" aria-labelledby="s4">
+    <h2 class="ask" id="s4"><span class="n">4</span>When and where</h2>
+    <fieldset><legend>Pickup or delivery</legend><div class="ways" id="way"></div></fieldset>
+    <div class="field" id="placeRow"><label for="place">Delivery address or ZIP</label><input id="place" maxlength="90" autocomplete="off" aria-describedby="placeE"><p class="err" id="placeE"></p></div>
+    <div class="two">
+      <div class="field"><label for="date">Date you need it</label><input id="date" type="date" aria-describedby="dateE"><p class="err" id="dateE"></p></div>
+      <div class="field"><label for="note">Notes, optional</label><textarea id="note" maxlength="300" rows="3" placeholder="A time, a hotel, a question"></textarea></div>
+    </div>
+  </section>
+
+  <section class="step" aria-labelledby="s5">
+    <h2 class="ask" id="s5"><span class="n">5</span>Check and send your message</h2>
+    <div class="bubble" id="msg" tabindex="0" role="group" aria-label="Your message"></div>
+    <a class="btn" id="send" href="https://ig.me/m/balloonatelier.la" target="_blank" rel="noopener">Copy and open Instagram</a>
+    <button class="link" id="copy" type="button">Only copy the message</button>
+    <p class="status" id="status" role="status"></p>
+    <p class="hint">Paste the message into the chat. You don't pay anything here. I'll confirm the price and the date in my reply.</p>
+  </section>
+</form>
+
+<section class="work" id="work">
+  <a class="scene" href="https://www.instagram.com/balloonatelier.la/reel/Dg8DlJnN6RW/" target="_blank" rel="noopener"><span id="hotel"></span><span class="under">Birthday in a Beverly Hills hotel room</span></a>
+  <div class="posts">
+    <h2>Sets I have made</h2>
+    <p>These are drawings. Tap one to see the real post on Instagram.</p>
+    <ul>
+      <li><a href="https://www.instagram.com/balloonatelier.la/reel/DhDlegUNDSb/" target="_blank" rel="noopener"><span class="shot" data-post="flowers"></span>Dried hydrangeas in a clear balloon</a></li>
+      <li><a href="https://www.instagram.com/balloonatelier.la/p/DdmgdSkATQy/" target="_blank" rel="noopener"><span class="shot" data-post="trucks"></span>For a three-year-old who loves trucks</a></li>
+      <li><a href="https://www.instagram.com/balloonatelier.la/reel/DfXxU8BhrYM/" target="_blank" rel="noopener"><span class="shot" data-post="reveal"></span>Gender reveal box</a></li>
+      <li><a href="https://www.instagram.com/balloonatelier.la/reel/DgndzVTNxpq/" target="_blank" rel="noopener"><span class="shot" data-post="bouquets"></span>Bouquets of 5, 7, 10 and 15</a></li>
+      <li><a href="https://www.instagram.com/balloonatelier.la/reel/Dg-iDJxRq7c/" target="_blank" rel="noopener"><span class="shot" data-post="tree"></span>Balloons on a Christmas tree</a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="know" id="know">
+  <div><h2>I make every set myself</h2><p>I try to build each order around what the person is into right now. The dried hydrangeas inside my clear balloons are real, and I cut every little flower by hand.</p></div>
+  <dl>
+    <div><dt>Pickup</dt><dd>Free, in Studio City.</dd></div>
+    <div><dt>Delivery</dt><dd>Across Los Angeles, for a fee that depends on the address.</dd></div>
+    <div><dt>Gender Reveal Box</dt><dd>50 balloons, your words on the box, a big bow and ribbons.</dd></div>
+    <div><dt>Hotel rooms</dt><dd>Yes, for birthdays and surprises. Write the name of the hotel in the notes.</dd></div>
+    <div><dt>How far ahead to order</dt><dd>Send me your date and I'll tell you if I can make it.</dd></div>
+    <div><dt>How long the balloons last</dt><dd>Ask me in the chat about the set you want.</dd></div>
+    <div><dt>Time, delivery fee and payment</dt><dd>We agree on these in the chat.</dd></div>
+  </dl>
+</section>
+</main>
+<footer><p>Demo version. The balloons here are drawings, not photos.</p><a href="https://www.tiktok.com/@balloonatelier.la" target="_blank" rel="noopener">TikTok</a></footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
